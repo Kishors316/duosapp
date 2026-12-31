@@ -38,7 +38,7 @@
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › Privacy Policy</nav>
     <article class="policy-card">
       <h1>Privacy Policy</h1>
-      <p class="policy-meta">Last updated: 24 November 2026</p>
+      <p class="policy-meta">Last updated: 31 December 2026</p>
       <nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#summary">1. The short version</a></li><li><a href="#collect">2. What we collect</a></li><li><a href="#why">3. Why we use it</a></li><li><a href="#location">4. Location sharing</a></li><li><a href="#partner">5. What your partner can see</a></li><li><a href="#providers">6. Service providers and transfers</a></li><li><a href="#retention">7. How long we keep data</a></li><li><a href="#security">8. Security</a></li><li><a href="#rights">9. Your rights and choices</a></li><li><a href="#children">10. Children</a></li><li><a href="#changes">11. Changes to this policy</a></li><li><a href="#contact">12. Contact</a></li></ol></nav>
 
 <p>This Privacy Policy explains what information DuosApp collects, why, and the choices you have. It applies to the DuosApp Android app and this website. It is written to meet the requirements of India's Digital Personal Data Protection Act, 2023, the EU/UK GDPR where they apply, and Google Play's User Data policy.</p>
@@ -47,7 +47,8 @@
 <ul>
   <li>DuosApp is a private app for two people. There is no public profile, no feed and no discovery.</li>
   <li>We collect only what the app needs to work: your Google sign-in identity, the profile you create, the content you share with your partner, and — only if you turn it on — your location.</li>
-  <li>We <strong>do not sell</strong> your data and <strong>do not use analytics or advertising trackers</strong>.</li>
+  <li>We <strong>do not sell</strong> your data and do not use analytics trackers.</li>
+  <li>The free version shows <strong>banner ads from Google AdMob</strong> on a few screens (Home, Couple Games and a strip above your chat). Ads never use your chats, photos or anything else you share, and they are never shown in the Secret Vault or other private spaces. <strong>Premium is ad-free</strong> for both partners. See <a href="#ads">section 6</a>.</li>
   <li>Music Mood shares <em>links</em> to songs, never music files. A song opens in the music service's own app, and only your phone talks to that service to look up the song's name and cover.</li>
   <li>Your data is readable only by your account and your paired partner's account, enforced by server-side security rules.</li>
   <li>You can delete your account and data from inside the app at any time.</li>
@@ -65,6 +66,7 @@
     <tr><td><strong>Secret Vault</strong></td><td>Photos, videos, notes and documents you add to the Vault (adding needs Premium). They are encrypted on your device before upload, so what we store is the encrypted content, plus each item's kind (photo, video, note or document), file type, size, who added it and when.</td><td>You and your partner.</td></tr>
     <tr><td><strong>Location</strong> (optional)</td><td>Precise latitude, longitude and accuracy, <em>only while you have location sharing switched on</em>. See <a href="#location">section 4</a>.</td><td>Your device, with your permission.</td></tr>
     <tr><td><strong>Device &amp; technical</strong></td><td>A push-notification token (Firebase Cloud Messaging), an app-integrity attestation (Firebase App Check / Play Integrity), presence status (online/offline), app version, and basic request logs kept by our infrastructure provider.</td><td>Your device and Google services.</td></tr>
+    <tr><td><strong>Advertising</strong> (free version only)</td><td>Your device's advertising ID, IP address, approximate location derived from it, device and app information, and how you interact with ads (for example impressions and taps), plus your ad-consent choice where it is asked for. Collected by Google AdMob, not by us; we never receive it. No ads are requested while you or your partner has Premium.</td><td>Google Mobile Ads SDK on your device.</td></tr>
     <tr><td><strong>Purchases</strong></td><td>Google Play purchase tokens and subscription status so we can unlock Premium for both partners. We never see your card or bank details — Google Play handles payment.</td><td>Google Play Billing.</td></tr>
     <tr><td><strong>Support</strong></td><td>Anything you send through Help &amp; Feedback in the app or by email.</td><td>You.</td></tr>
   </tbody>
@@ -76,10 +78,11 @@
   <li><strong>To run the app</strong> — deliver your messages and content to your partner, keep you signed in, send notifications, and sync across your devices.</li>
   <li><strong>To keep it private and safe</strong> — verify that requests come from a genuine copy of DuosApp (App Check), enforce that only the two paired accounts can read a chat, and investigate reports of abuse.</li>
   <li><strong>To provide Premium</strong> — verify purchases with Google Play and apply Premium to both partners.</li>
+  <li><strong>To show ads in the free version</strong> — Google AdMob chooses and measures the banner ads, and uses data for fraud prevention. Premium turns ads off for both of you.</li>
   <li><strong>To support you</strong> — respond to feedback and bug reports.</li>
   <li><strong>To meet legal obligations</strong> — including responding to lawful requests and our <a href="child-safety.html">Child Safety Standards</a>.</li>
 </ul>
-<p>Under the GDPR, our legal bases are performance of our contract with you (Terms), our legitimate interests in keeping the service secure, your consent (for location and notifications, which you can withdraw), and compliance with legal obligations. Under the DPDP Act, we process your data for the specified purposes above with your consent or for legitimate uses permitted by the Act.</p>
+<p>Under the GDPR, our legal bases are performance of our contract with you (Terms), our legitimate interests in keeping the service secure, your consent (for location, notifications and, where the law requires it, personalised ads, all of which you can withdraw), and compliance with legal obligations. Under the DPDP Act, we process your data for the specified purposes above with your consent or for legitimate uses permitted by the Act.</p>
 
 <h2 id="location">4. Location sharing</h2>
 <ul>
@@ -101,8 +104,18 @@
 <ul>
   <li><strong>Firebase Authentication</strong> (sign-in), <strong>Cloud Firestore</strong> and <strong>Realtime Database</strong> (app data and presence), <strong>Cloud Storage for Firebase</strong> (photos, videos, voice notes, doodles, vault files), <strong>Cloud Functions</strong> (notifications, purchase verification, account deletion, Secret Vault keys and retention), <strong>Firebase Cloud Messaging</strong> (notifications), <strong>Firebase App Check</strong> with Play Integrity (abuse prevention) and <strong>Firebase Remote Config</strong> (minimum-version checks).</li>
   <li><strong>Google Play Billing</strong> for purchases.</li>
+  <li><strong>Google AdMob</strong> (the Google Mobile Ads SDK and Google's User Messaging Platform) for banner ads and ad consent in the free version.</li>
 </ul>
-<p>Data is stored on Google Cloud infrastructure, which may be located outside your country, including outside India and the European Economic Area. Google maintains standard contractual safeguards for such transfers. We do not share your personal data with advertisers, data brokers or any other third party, and we only disclose it where the law requires or to protect someone's safety. The music-service requests described below are made by your own phone, only when you use Music Mood.</p>
+<p>Data is stored on Google Cloud infrastructure, which may be located outside your country, including outside India and the European Economic Area. Google maintains standard contractual safeguards for such transfers. Apart from what Google AdMob collects for ads in the free version (below), we do not share your personal data with advertisers, data brokers or any other third party, and we only disclose it where the law requires or to protect someone's safety. The music-service requests described below are made by your own phone, only when you use Music Mood.</p>
+<h3 id="ads">Ads (free version)</h3>
+<ul>
+  <li>The free version shows a banner ad on the Home screen, under the list of Couple Games, along the bottom of every game and in a strip under the header of Chat. In Chat the ad sits outside the conversation and never sees it. Ads are never shown in the Secret Vault, the Doodle board, the map, your photos, settings or while you sign in or pair.</li>
+  <li>The banners are served by <strong>Google AdMob</strong>. The Google Mobile Ads SDK in the app collects the data listed in <a href="#collect">section 2</a> (including your device's advertising ID) to show, limit and measure ads and to prevent fraud. Google's use of it is described at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</li>
+  <li>Ads are chosen without any of your DuosApp content: we never pass your chats, photos, diary, answers, location or anything you share to Google or to advertisers.</li>
+  <li><strong>Consent.</strong> In the European Economic Area, the UK and Switzerland, the app shows Google's consent message, where you choose how your data may be used for ads, and you can change your choice at any time in Settings → Ad privacy choices.</li>
+  <li><strong>Your controls.</strong> You can reset or delete your advertising ID, or opt out of personalised ads, in Android settings (Settings → Privacy → Ads, or Google → Ads on some phones).</li>
+  <li><strong>Premium is ad-free.</strong> While you or your partner has Premium, no ads are requested or shown.</li>
+</ul>
 <h3 id="music">Music services (Music Mood)</h3>
 <ul>
   <li>When you paste a song link, your phone asks that music service for the song's public details — its title, artist and cover image — using the service's public link-preview or lookup tools (for example Spotify's and YouTube's oEmbed, or Apple's iTunes lookup). The request goes straight from your phone to the music service, which receives the link and your device's IP address, just as when you open a link in a browser. Your partner's phone does not make this request; it reads the details from our servers.</li>
@@ -141,6 +154,7 @@
   <li><strong>Location:</strong> switch sharing off in the app or revoke the permission in Android settings.</li>
   <li><strong>Notifications:</strong> manage them in Android settings or in the app.</li>
   <li><strong>Birth year:</strong> you decide whether it is stored and whether your partner sees it.</li>
+  <li><strong>Ads:</strong> change your ad consent in Settings → Ad privacy choices (where it applies), reset or delete your advertising ID in Android settings, or remove ads entirely with Premium.</li>
   <li><strong>Portability, objection, restriction, withdrawal of consent, complaints:</strong> email us and we will respond within 30 days. You also have the right to complain to your data protection authority (in India, the Data Protection Board).</li>
 </ul>
 
